@@ -1,0 +1,23 @@
+COMUNIDAD SEGURA 2026 — REVELACIÓN CON NETLIFY FUNCTIONS
+
+Contenido:
+- public/index.html: página pública (no contiene el nombre de la ganadora).
+- netlify/functions/ganadora.mjs: función que solo devuelve el nombre después de la hora indicada.
+- netlify.toml: configuración de publicación y funciones.
+
+PASOS:
+1. Sube esta carpeta a un repositorio de GitHub.
+2. En Netlify: Add new site > Import an existing project > GitHub.
+3. Selecciona el repositorio y despliega. Netlify leerá netlify.toml.
+4. En el sitio de Netlify: Site configuration > Environment variables.
+5. Añade:
+   Key: WINNER_NAME
+   Value: Rosa Molleda
+6. Guarda la variable y vuelve a desplegar (Deploys > Trigger deploy > Deploy site).
+
+Hora configurada: 24/12/2026 15:00, hora de Perú (UTC-5).
+No pongas el nombre de la ganadora en el HTML. Configúralo solo como variable de entorno en Netlify.
+
+IMPORTANTE:
+- No publiques este proyecto mediante un simple arrastre del HTML suelto a Netlify Drop: las funciones necesitan desplegarse junto con el sitio.
+- La página consulta la función después de las 3:00 p. m.; la función también valida la hora del lado del servidor.
