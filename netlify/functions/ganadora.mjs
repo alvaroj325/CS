@@ -1,6 +1,6 @@
 export default async () => {
   // Hora oficial: 24/12/2026 a las 3:00 p. m. en Perú (UTC-5).
-  const revealAt = Date.UTC(2026, 11, 24, 20, 0, 0);
+  const revealAt = Date.UTC(2026, 11, 24, 19, 16, 0);
 
   const headers = {
     "Content-Type": "application/json; charset=utf-8",
